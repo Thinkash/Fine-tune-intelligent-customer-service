@@ -1,0 +1,16 @@
+# 模型权重和检查点文件 (过大，不适合直接提交到 GitHub)
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# 缓存和日志
+__pycache__/
+*.log
+.DS_Store
+
+# 训练相关的评估或状态文件 (可选忽略)
+trainer_state.json
+rng_state.pth
+optimizer.pt
+scheduler.pt
